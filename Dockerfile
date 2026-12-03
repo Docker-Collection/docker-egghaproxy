@@ -1,4 +1,4 @@
-FROM haproxytech/haproxy-alpine:3.4.9@sha256:35ca5d45b365694f570eccf369634d60548892fb18186858348cc5c0d15a6927
+FROM haproxytech/haproxy-alpine:3.5.0@sha256:31133e98829f801b74e43eac222fd40124990e4b3b864d24c41aa9bd7f6c84ce
 
 RUN adduser --disabled-password --home /home/container container
 
